@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-04 08:36Z",
+ "as_of": "2026-12-04 17:57Z",
  "sample": false,
  "tier1": {
   "poly_mode_usd": 90000.0,
   "poly_p10_usd": 85000.0,
   "poly_p90_usd": 90000.0,
-  "poly_volume_usd": 107026682.79101303,
-  "poly_p_ge_100k": 0.0095,
-  "poly_p_le_50k": 0.8785,
+  "poly_volume_usd": 107701821.38486701,
+  "poly_p_ge_100k": 0.0075,
+  "poly_p_le_50k": 0.927,
   "exchange_reserves_btc": 2210000,
   "_src_exchange_reserves": "Glassnode via media, Mar 2026 (7-yr low). Update weekly.",
   "exchange_netflow_30d_btc": -38000,
@@ -40,7 +40,7 @@
   "_src_urpd": "$86.9K cluster per The Block cost-basis reporting, May 2026; others estimated. Replace weekly from checkonchain URPD."
  },
  "tier3": {
-  "ssr": 3.684318149098558,
+  "ssr": 3.614731891090253,
   "mvrv": 1.27,
   "mvrv_z": 0.42,
   "nupl": 0.12,
@@ -53,11 +53,10 @@
   "_src_m2": "US M2 proxy \u2014 pipeline computes from FRED if key set; global composite is manual."
  },
  "strategy": {
-  "strc_price": 95.01,
-  "mstr_price": 70.95999908447266,
   "mnav_ev": 1.04,
   "mnav_basic": 0.722,
   "btc_holdings": 840447,
+  "strc_price": 95.01,
   "usd_reserve_usd": 4650000000,
   "strc_atm_remaining_usd": 17511000000,
   "global_runway_months": 31.3,
@@ -1524,11 +1523,11 @@
    ],
    [
     "2026-12-04",
-    3.807281
+    3.806674
    ],
    [
     "2026-12-04",
-    3.684318
+    3.614732
    ]
   ],
   "stables": [
@@ -11930,7 +11929,7 @@
    ],
    [
     "2026-12-04",
-    279478732688.83
+    279523249523.87
    ]
   ],
   "gtrends": [
@@ -22944,7 +22943,7 @@
    ],
    [
     "2026-12-04",
-    0.0095
+    0.0075
    ]
   ],
   "poly_p50": [
@@ -23342,7 +23341,7 @@
    ],
    [
     "2026-12-04",
-    0.8785
+    0.927
    ]
   ],
   "reserves": [
